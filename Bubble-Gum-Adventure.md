@@ -65,6 +65,13 @@ La mayoría de los sprites utilizados son importados de la asset store en concre
 
 ![Tilemap](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/5e82dd94-5c5e-4a53-93df-6a1fefe22140.webp)
 **Tilemap**
+
+![Animación de Correr](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/486b316d-a153-4750-92b1-363317d2ea19.webp)
+**Animación de correr**
+
+![Ejemplo diseño de nivel](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/5f4368fb-de64-4beb-a72e-dc86e2b8526a.webp)
+**Ejemplo diseño de nivel**
+
 ## Diagramas
 
 
