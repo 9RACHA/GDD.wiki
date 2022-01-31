@@ -55,8 +55,16 @@ Apto para todos los públicos
 La mayoría de los sprites utilizados son importados de la asset store en concreto de la popular y bien valorada “Free Platform Game Assets”, aunque también se utilizaron otros como “Sunnyland” para la rana enemiga y “Free Pixel Art FX Package” para la animación al recoger una moneda. 
 
 ![Personaje](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/df78b432-6061-4622-a5ee-0e9ffc3a15bf.webp)
+**Personaje**
 
+![Enemigo](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/57878e1d-257f-4606-a99b-95bf735636d5.webp)
+**Enemigos**
 
+![Monedas](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/9d9b348c-a273-4445-a4de-45eee8eec59a.webp)
+**Monedas**
+
+![Tilemap](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/5e82dd94-5c5e-4a53-93df-6a1fefe22140.webp)
+**Tilemap**
 ## Diagramas
 
 
