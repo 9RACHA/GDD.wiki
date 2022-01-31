@@ -81,9 +81,10 @@ La mayoría de los sprites utilizados son importados de la asset store en concre
 **Ejemplo diseño de nivel**
 
 ![Rana ](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/a5da85af-7140-40e3-8fc4-11e652c3f135.webp)
-**Animación Rana Enemiga**
+**Animación Rana**
 
-## Diagramas
+![Efecto Moneda](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/3c636a02-483f-41bb-bc4f-a3141c703641.webp)
+**Efecto Moneda**
 
 
 
