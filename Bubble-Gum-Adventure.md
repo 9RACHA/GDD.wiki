@@ -4,6 +4,7 @@
 ##  Título: Bubble Gum Adventure
 
 ## Estudio: RachaDEV
+
 Creado por un desarrollador independiente con el nombre de Racha 
 ![Logo](https://github.com/9RACHA/GDD/blob/master/RACHA%20Dev.png?raw=true)
 
