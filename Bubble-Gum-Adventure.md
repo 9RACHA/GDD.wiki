@@ -100,6 +100,14 @@ La mayoría de los sprites utilizados son importados de la asset store en concre
 ![Efecto Moneda](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/3c636a02-483f-41bb-bc4f-a3141c703641.webp)
 **Efecto Moneda**
 
+***
+
+## Flujo de mercado
+
+Sera un juego Free to Play con anuncios integrados. El factor competitivo será importante por lo que en un futuro tendrá una tabla de ranking, con el top 500 de cada región(Dividido por continentes). 
+
+
+
 
 
 
