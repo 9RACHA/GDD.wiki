@@ -19,7 +19,7 @@ Apto para todos los públicos
 ***
 
 
-#  Mecánicas: 
+#  Mecánicas/Controles: 
 Son simples, el personaje podrá moverse a izquierda o derecha con las teclas A y D o las respectivas flechas, y también puede saltar con el espacio.
 
 ## Meta Juego:
@@ -28,7 +28,21 @@ Si el jugador contacta con cualquiera de estas trampas quedará eliminado, se re
 Al conseguir todas las monedas sin morir, podremos avanzar de escena automáticamente. Hay un total de 3 escenas.
 
 ## Competencias/Inspiración:
-La jugabilidad puede recordar un poco a la de Super Meat Boy, ya que no hay puntos de guardado y el personaje reaparece constantemente al morir para darle mayor dinamismo al juego; Aunque también tiene ciertas similitudes con la famosa y exitosa saga de Mario ya que también hay que recoger unas monedas para las que es necesario saltar para conseguirlas y evitar una serie de enemigos.
+La jugabilidad puede recordar un poco a la de _**Super Meat Boy**_, ya que no hay puntos de guardado y el personaje reaparece constantemente al morir para darle mayor dinamismo al juego; Aunque también tiene ciertas similitudes con la famosa y exitosa saga de _**Mario**_ ya que también hay que recoger unas monedas para las que es necesario saltar para conseguirlas y evitar una serie de enemigos.
+Por ultimo también tiene una cierta inspiración del _**Flappy Bird**_, por el factor pique.
+
+![Super Meat Boy](https://www.gamereactor.es/media/20/supermeatboy_3352073b.jpg) 
+Super Meat Boy.
+
+![Super Mario Bros](https://cl.buscafs.com/www.levelup.com/public/uploads/images/378383_1140x516.jpg) 
+Super Mario Bros.
+
+![Flappy Bird](https://www.enter.co/wp-content/uploads/2019/06/flappy-bird-1024x768.jpg)
+Flappy Bird
+
+
+
+
 
 ## Historia
 Es la historia de Gum un chicle defectuoso que tomó vida gracias a los experimentos de un científico loco llamado Fernando Simón. Después de experimentar con plutonio, células madre y un tipo de virus desconocido hasta la fecha, que estaba congelado en el continente Antártico. Al mezclar estos componentes vertió sin querer la pócima con la que estaba trabajando en un chicle que se encontraba tirado en una papelera. Gum nació al 3º día y se volvió un ser inteligente(más que un pulpo) y con autonomía propia, pero ahora el profesor lo utiliza como sujeto de pruebas y Gum solo obtiene su recompensa que es  Coca-Cola, cuando obtiene las monedas del campo de pruebas que es lo que jugaremos nosotros. Cabe destacar que es un ser indestructible se regenera constantemente gracias a su composición moldeable pero a la vez resistente.
